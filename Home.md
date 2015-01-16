@@ -1,0 +1,1 @@
+Even better Bookmarklet -> http://qoomon.blogspot.de/2014/01/jira-issue-card-printer-bookmarklet.html
